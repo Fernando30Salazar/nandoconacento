@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CoquiPhotos</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:white;
+color:#41444B;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:40px;
+background:#FCF9EA;
+}
+
+header img{
+width:120px;
+}
+
+h1{
+font-size:40px;
+margin:10px;
+}
+
+.subtitle{
+font-size:18px;
+letter-spacing:2px;
+}
+
+/* CARRUSEL */
+
+.carousel{
+width:100%;
+overflow:hidden;
+position:relative;
+}
+
+.carousel-track{
+display:flex;
+width:200%;
+animation:scroll 20s linear infinite;
+}
+
+.carousel img{
+width:25%;
+height:400px;
+object-fit:cover;
+}
+
+@keyframes scroll{
+0%{
+transform:translateX(0);
+}
+100%{
+transform:translateX(-50%);
+}
+}
+
+/* SECTIONS */
+
+.section{
+padding:60px;
+text-align:center;
+}
+
+.section h2{
+margin-bottom:40px;
+font-size:30px;
+}
+
+/* GRID */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+max-width:1100px;
+margin:auto;
+}
+
+/* CARD */
+
+.card{
+border:1px solid #ddd;
+border-radius:12px;
+overflow:hidden;
+transition:0.35s;
+background:white;
+cursor:pointer;
+}
+
+.card:hover{
+transform:translateY(-8px) scale(1.03);
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card-body{
+padding:15px;
+}
+
+.card-body h4{
+margin:10px 0;
+}
+
+.btn{
+display:inline-block;
+margin-top:10px;
+padding:10px 15px;
+background:#41444B;
+color:white;
+text-decoration:none;
+border-radius:6px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#2e3035;
+}
+
+/* SOCIAL */
+
+.social{
+margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<img src="">
+
+<h1>Nandoconacento</h1>
+
+<div class="subtitle">
+Fotografía · Diseño · Música
+</div>
+
+</header>
+
+<!-- CARRUSEL -->
+
+<div class="carousel">
+
+<div class="carousel-track">
+
+<img src="img/1.jpeg">
+<img src="img/5.jpeg">
+<img src="img/16.jpeg">
+<img src="img/15.jpeg">
+
+<img src="img/1.jpeg">
+<img src="img/5.jpeg">
+<img src="img/16.jpeg">
+<img src="img/15.jpeg">
+
+</div>
+
+</div>
+
+<!-- MIS DISEÑOS -->
+
+<section class="section">
+
+<h2>Mis diseños</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="img/3.jpeg">
+<div class="card-body">
+<h4>No veo bien</h4>
+<p>Representando la cancion no veo bien de nsqk&Roz</p>
+</div>
+</div>
+
+<div class="card">
+<img src="img/6.jpeg">
+<div class="card-body">
+<h4>Los Alpes</h4>
+<p>Representación de la canción los alpes Nsqk&Nina</p>
+</div>
+</div>
+
+<div class="card">
+<img src="img/7.jpeg">
+<div class="card-body">
+<h4>Liberty Walk</h4>
+<p>Representación del carro japones</p>
+</div>
+</div>
+
+<div class="card">
+<img src="img/8.jpeg">
+<div class="card-body">
+<h4>Liberty Walk</h4>
+<p>Representación del carro japones</p>
+</div>
+</div>
+
+<div class="card">
+<img src="img/9.jpeg">
+<div class="card-body">
+<h4>Blue Eyes</h4>
+<p>Profundizar la esencia de ella </p>
+</div>
+</div>
+
+<div class="card">
+<img src="img/10.jpeg">
+<div class="card-body">
+<h4>La calaca</h4>
+<p>Diseño realizado en el dia de muertos</p>
+</div>
+</div>
+
+<div class="card">
+<img src="img/11.jpeg">
+<div class="card-body">
+<h4>Goat</h4>
+<p>El mejor frestyler que existe</p>
+</div>
+</div>
+
+<div class="card">
+<img src="img/12.jpeg">
+<div class="card-body">
+<h4>Sintonia</h4>
+<p>El abrazo de perdonar la mente </p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- MUSICA -->
+
+<section class="section">
+
+<h2>Música que me inspira</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="img/1m.jpeg">
+<div class="card-body">
+<h4>Terminal con el rico - meneconacento</h4>
+<p>"Partir nos toma tiempo
+Y no partir es nunca comenzar"</p>
+<a class="btn" href="https://youtu.be/N2o9Cg8oMAk?si=24zd5TZvRvwRh7Ou" target="_blank">Escuchar</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/2m.png">
+<div class="card-body">
+<h4>Tequila de más - Ivana&Meneconacento</h4>
+<p>"Ya no me mires así, me dejo llevar
+Y no estamos juntos"</p>
+<a class="btn" href="https://youtu.be/IbXs9Ejb6L4?si=6zEJeQO2D0_XiWP2" target="_blank">Escuchar</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/3m.png">
+<div class="card-body">
+<h4>Kombate - Nsqk</h4>
+<p>"Pero creo que no nacimos pa' tenernos
+Y eso sí me pesa demasiado"</p>
+<a class="btn" href="https://youtu.be/lEKEzgAlqmw?si=4lreQJw4i5OgZfTj" target="_blank">Escuchar</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/4m.png">
+<div class="card-body">
+<h4>Los Alpes - Nsqk&Nina</h4>
+<p>"Si tan solo me miraras como antes
+Como cuando yo era todo para ti"</p>
+<a class="btn" href="https://youtu.be/wyf7Oheb62Q?si=qjSv3o0SUFukdCTs" target="_blank">Escuchar</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/5m.png">
+<div class="card-body">
+<h4>Mami 100pre sabe - Alvaro diaz&Nsqk</h4>
+<p>"Y si no eres tú
+Yo le pido a Dios que sea igual que tú"</p>
+<a class="btn" href="https://youtu.be/wGCtBWejgoc?si=NFfKC_twVF3zytbz" target="_blank">Escuchar</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/to.jpg">
+<div class="card-body">
+<h4>Tonos de Azul - Nsqk</h4>
+<p>"Quisiera que mi mano sea la que busques
+Para decirte que ya no te preocupes"</p>
+<a class="btn" href="https://youtu.be/aOYPc3fJbvc?si=WO_Ygf4AKHOXBymC" target="_blank">Escuchar</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/7m.png">
+<div class="card-body">
+<h4>Maquillaje - Meneconacento</h4>
+<p>"Tengo miedo de que no puedas conciliar el sueño
+Y que cuando te desmaquilles, se te borre la sonrisa"</p>
+<a class="btn" href="https://youtu.be/Z9AW7yLTZKM?si=LwoyPDW3rMLgezPO" target="_blank">Escuchar</a>
+</div>
+</div>
+
+<div class="card">
+<img src="img/8m.png">
+<div class="card-body">
+<h4>No basta con querernos más -Nsqk</h4>
+<p>"No me gusta abandonar
+Duele, tener que echarme pa' atrás para ya no lastimarte
+Y duele, juntos ya no caminar, cada quien a su lugar
+Duele"</p>
+<a class="btn" href="https://youtu.be/uJXS0GKM6qs?si=Iux51UWMG89slI_b" target="_blank">Escuchar</a>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- PLAYLIST -->
+
+<section class="section">
+
+<h2>Mi playlist</h2>
+
+<a href="https://open.spotify.com/playlist/1pTXxACFbztFF32ynaxZmz?si=SxJOCvDlQMWL73zeo3XRWw" target="_blank">
+
+<img src="img/mu.jpg" 
+style="
+width:60%;
+max-width:500px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+transition:0.3s;
+">
+
+</a>
+
+<p style="margin-top:15px;">
+Escucha la playlist completa en Spotify
+<p>Dar clic a la imagen</p>
+</p>
+
+</section>
+
+<!-- REDES -->
+
+<section class="section">
+
+<h2>Mis redes</h2>
+
+<div class="social">
+<a class="btn" href="https://www.atom.bio/jesusaoj3002" target="_blank">Ver mi Linktree</a>
+</div>
+
+</section>
+
+</body>
+</html>
